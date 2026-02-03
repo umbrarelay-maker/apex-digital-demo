@@ -1,21 +1,23 @@
 export default function CTA() {
   return (
-    <section id="contact" className="py-20 md:py-32 bg-dark relative overflow-hidden">
-      <div className="absolute top-0 left-1/3 w-96 h-96 bg-primary/10 rounded-full blur-3xl" />
-      <div className="absolute bottom-0 right-1/3 w-96 h-96 bg-secondary/10 rounded-full blur-3xl" />
-      <div className="relative max-w-4xl mx-auto px-6 text-center">
-        <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">Ready to 10x Your Growth?</h2>
-        <p className="text-gray-300 text-lg mb-10 max-w-2xl mx-auto">
-          Book a free 30-minute strategy call. We&apos;ll audit your current digital presence and show you exactly where the opportunities are.
+    <section id="contact" className="py-32 md:py-40 px-6">
+      <div className="max-w-2xl mx-auto text-center">
+        <p className="text-text-tertiary text-sm tracking-widest uppercase mb-4">Get started</p>
+        <h2 className="text-3xl md:text-5xl font-semibold text-primary tracking-tight mb-6">
+          Let&apos;s build something
+          <br />
+          <span className="text-text-tertiary">worth talking about.</span>
+        </h2>
+        <p className="text-text-secondary text-lg leading-relaxed mb-12 max-w-lg mx-auto">
+          Book a free 30-minute strategy call. We&apos;ll audit your digital presence and map out where the real opportunities are.
         </p>
-        <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="mailto:hello@apexdigital.com" className="bg-primary hover:bg-primary-dark text-white px-10 py-4 rounded-full font-semibold text-lg transition-all hover:shadow-xl hover:shadow-primary/25">
-            Book Your Free Call
-          </a>
-          <a href="mailto:hello@apexdigital.com" className="border border-white/20 hover:border-white/40 text-white px-10 py-4 rounded-full font-semibold text-lg transition-all">
-            hello@apexdigital.com
-          </a>
-        </div>
+        <a
+          href="mailto:hello@apexdigital.com"
+          className="inline-flex items-center gap-2 bg-primary hover:bg-primary-hover text-white px-8 py-4 rounded-full text-sm font-medium transition-all duration-300 hover:shadow-lg hover:shadow-black/10 group"
+        >
+          Start a conversation
+          <span className="inline-block transition-transform duration-300 group-hover:translate-x-1">→</span>
+        </a>
       </div>
     </section>
   );

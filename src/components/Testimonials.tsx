@@ -1,34 +1,40 @@
 const testimonials = [
-  { name: "Sarah Chen", role: "CEO, TechFlow", text: "Apex Digital transformed our online presence. Organic traffic up 340% in 6 months — and our cost per lead dropped by half.", avatar: "SC" },
-  { name: "Marcus Rivera", role: "Founder, GreenLeaf Co", text: "Their PPC team is next-level. We went from burning budget to a 5.2x ROAS within the first quarter. Absolute game-changers.", avatar: "MR" },
-  { name: "Emily Watson", role: "CMO, UrbanEdge", text: "The website they built us isn't just beautiful — it converts. 68% increase in qualified leads since launch.", avatar: "EW" },
+  {
+    text: "Apex Digital transformed our online presence. Organic traffic up 340% in six months — and our cost per lead dropped by half.",
+    name: "Sarah Chen",
+    role: "CEO, TechFlow",
+  },
+  {
+    text: "Their PPC team is extraordinary. We went from burning budget to a 5.2× ROAS within the first quarter.",
+    name: "Marcus Rivera",
+    role: "Founder, GreenLeaf",
+  },
+  {
+    text: "The website they built us isn't just beautiful — it converts. 68% increase in qualified leads since launch.",
+    name: "Emily Watson",
+    role: "CMO, UrbanEdge",
+  },
 ];
 
 export default function Testimonials() {
   return (
-    <section id="testimonials" className="py-20 md:py-32 bg-gray-light">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center mb-16">
-          <span className="text-primary font-semibold text-sm uppercase tracking-wider">Testimonials</span>
-          <h2 className="text-3xl md:text-5xl font-bold text-dark mt-3 mb-4">What Our Clients Say</h2>
+    <section id="testimonials" className="py-32 md:py-40 px-6 bg-surface">
+      <div className="max-w-6xl mx-auto">
+        <div className="max-w-xl mb-20">
+          <p className="text-text-tertiary text-sm tracking-widest uppercase mb-4">Testimonials</p>
+          <h2 className="text-3xl md:text-4xl font-semibold text-primary tracking-tight">
+            Trusted by teams
+            <br />
+            that demand results.
+          </h2>
         </div>
         <div className="grid md:grid-cols-3 gap-8">
           {testimonials.map((t) => (
-            <div key={t.name} className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-lg transition-shadow">
-              <div className="flex items-center gap-1 mb-4">
-                {[...Array(5)].map((_, i) => (
-                  <span key={i} className="text-accent">★</span>
-                ))}
-              </div>
-              <p className="text-dark/80 leading-relaxed mb-6">&ldquo;{t.text}&rdquo;</p>
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-secondary flex items-center justify-center text-white text-sm font-bold">
-                  {t.avatar}
-                </div>
-                <div>
-                  <div className="font-semibold text-dark text-sm">{t.name}</div>
-                  <div className="text-gray text-xs">{t.role}</div>
-                </div>
+            <div key={t.name} className="hover-lift bg-white rounded-2xl p-8 md:p-10 border border-border-light">
+              <p className="text-text-secondary leading-relaxed mb-8">&ldquo;{t.text}&rdquo;</p>
+              <div>
+                <div className="text-sm font-medium text-primary">{t.name}</div>
+                <div className="text-xs text-text-tertiary mt-0.5">{t.role}</div>
               </div>
             </div>
           ))}
